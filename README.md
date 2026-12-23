@@ -99,7 +99,7 @@ SB3 做完后，我让 Codex 把它录成高度 1080 像素、每秒 30 帧的�
 
 ## 署名
 
-- 原作：[《Neurotoxin》官方 MV（哔哩哔哩）](https://www.bilibili.com/video/BV1Znss6wErh/)
+- 原作：[让我的毒缓慢渗透你神经 - Neurotoxin 【Evil原创曲】](https://www.bilibili.com/video/BV1Znss6wErh/)
 - Scratch 版画面：bddjr，使用 GPT 6.3 Astra 制作
 - 演唱：Evil Neuro
 - 作曲、编曲：Camellia（かめりあ）
