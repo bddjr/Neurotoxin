@@ -1,0 +1,48 @@
+# Local media and Scratch archives, in any directory
+*.mp4
+*.mp3
+*.sb3
+
+# Keep the original paths, but publish only sources and two comparisons.
+/.work/*
+!/.work/build/
+/.work/build/*
+!/.work/build/*.py
+!/.work/build/vocals.json
+
+!/.work/music/
+/.work/music/*
+!/.work/music/*.py
+
+!/.work/player/
+/.work/player/*
+!/.work/player/*.mjs
+!/.work/player/package.json
+!/.work/player/package-lock.json
+
+!/.work/review/
+/.work/review/*
+!/.work/review/compare-frames.ps1
+!/.work/review/reference-vs-current.png
+!/.work/review/1080p30-nvenc-pixelcheck.png
+
+# Generated output and local models
+/dist/
+*.onnx
+*.npy
+ggml-*.bin
+
+# Python and Node.js
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.cache/
+*.log
+
+# Local settings
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini

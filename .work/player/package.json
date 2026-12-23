@@ -1,0 +1,16 @@
+{
+  "name": "neurotoxin-stock-player",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@scratch/scratch-render": "16.1.0",
+    "@scratch/scratch-storage": "16.1.0",
+    "@scratch/scratch-svg-renderer": "16.1.0",
+    "@scratch/scratch-vm": "16.1.0",
+    "esbuild": "^0.28.2",
+    "events": "^3.3.0",
+    "jszip": "3.10.2",
+    "playwright-core": "1.59.1",
+    "scratch-audio": "2.0.277"
+  }
+}
