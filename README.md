@@ -41,6 +41,8 @@
 
 Codex 自己选择了用 Python 写脚本，没用 ScratchScript。它把文字和图形画成 SVG，把角色、积木和动画时间表写进 `project.json`，再连同音频打包成 SB3。点绿旗之后，负责播放的是 Scratch 积木。
 
+我觉得这次已经挺接近「许愿式编程」了，但离纯许愿还是差了点。毕竟我研究过 Scratch，知道 SB3 里有个 `project.json`，还知道提醒 AI 去查它的结构。要是按「我只管许愿，怎么实现全靠 AI 自己琢磨」这个标准来算，我这个许愿的人就已经有点超模了。
+
 想看代码，可以从 [make.py 的镜头顺序](.work/build/make.py) 开始，再看 [direction.py 怎么安排每个词的动作](.work/build/direction.py) 和 [project.py 怎么生成积木](.work/build/project.py)。
 
 ## 三次有用的返工
