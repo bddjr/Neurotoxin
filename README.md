@@ -6,7 +6,7 @@
 
 这只是一次个人实验，不是对模型能力的系统评测。仓库里的代码和聊天记录**仅供参考**。
 
-为什么选《Neurotoxin》？我一开始想的就是，大家都在做 `world.execute(me);`，那我就选首别的，多少得有点不一样嘛。况且那首歌我自己都听腻了。我想看看，给 AI 一首《Neurotoxin》，它能做出什么样的 MV。
+为什么选[《Neurotoxin》](https://www.bilibili.com/video/BV1Znss6wErh/)？我一开始想的就是，大家都在做 `world.execute(me);`，那我就选首别的，多少得有点不一样嘛。况且那首歌我自己都听腻了。我想看看，给 AI 这首歌，它能做出什么样的 MV。
 
 我在[第一条提示词](docs/CHAT.md#prompt-01)里提到 `world.execute(me);`，只是想拿它的 HTML 版 MV 举个例子，让 AI 在文字和图形的组合上多发挥点想象力。
 
@@ -99,7 +99,8 @@ SB3 做完后，我让 Codex 把它录成高度 1080 像素、每秒 30 帧的�
 
 ## 署名
 
-- 画面：bddjr，使用 GPT 6.3 Astra 制作
+- 原作：[《Neurotoxin》官方 MV（哔哩哔哩）](https://www.bilibili.com/video/BV1Znss6wErh/)
+- Scratch 版画面：bddjr，使用 GPT 6.3 Astra 制作
 - 演唱：Evil Neuro
 - 作曲、编曲：Camellia（かめりあ）
 - 作词：Camellia、QueenPb
